@@ -1,0 +1,119 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Big Website</title>
+  <style>
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      background:#eef2ff;
+      color:#222;
+      line-height:1.6;
+    }
+    header{
+      background:#4f46e5;
+      color:white;
+      padding:30px;
+      text-align:center;
+    }
+    nav{
+      background:#3730a3;
+      padding:10px;
+      display:flex;
+      justify-content:center;
+      gap:15px;
+    }
+    nav a{
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+    }
+    nav a:hover{ text-decoration:underline }
+    section{
+      padding:30px;
+      max-width:900px;
+      margin:auto;
+    }
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:20px;
+    }
+    .card{
+      background:white;
+      padding:20px;
+      border-radius:12px;
+      box-shadow:0 8px 20px rgba(0,0,0,.1);
+    }
+    button{
+      padding:10px 16px;
+      border:none;
+      border-radius:8px;
+      background:#4f46e5;
+      color:white;
+      cursor:pointer;
+    }
+    button:hover{background:#4338ca}
+    footer{
+      background:#111827;
+      color:#ccc;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body><header>
+  <h1>My Simple Website</h1>
+  <p>A clean, beginner‑friendly website example</p>
+</header><nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#features">Features</a>
+  <a href="#contact">Contact</a>
+</nav><section id="home">
+  <h2>Welcome</h2>
+  <p>
+    This is a larger version of a simple website. It uses only HTML, CSS, and a little JavaScript.
+    You can study it to understand page structure, styling, and layout.
+  </p>
+  <button onclick="alert('Welcome to the site!')">Say Hello</button>
+</section><section id="about">
+  <h2>About This Site</h2>
+  <p>
+    This website is designed for beginners. The layout includes a header, navigation bar,
+    multiple sections, cards, buttons, and a footer.
+  </p>
+  <p>
+    You can expand this by adding images, animations, forms, or more JavaScript logic.
+  </p>
+</section><section id="features">
+  <h2>Features</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Simple Layout</h3>
+      <p>Easy to read structure using semantic HTML elements.</p>
+    </div>
+    <div class="card">
+      <h3>Responsive</h3>
+      <p>Works on mobile, tablet, and desktop screens.</p>
+    </div>
+    <div class="card">
+      <h3>Clean Design</h3>
+      <p>Minimal colors and spacing for better readability.</p>
+    </div>
+    <div class="card">
+      <h3>Beginner Friendly</h3>
+      <p>No frameworks, no libraries, just pure HTML and CSS.</p>
+    </div>
+  </div>
+</section><section id="contact">
+  <h2>Contact</h2>
+  <p>If this were a real website, a contact form would be here.</p>
+  <button onclick="alert('Message sent (demo)!')">Send Message</button>
+</section><footer>
+  <p>© 2026 Simple Website | Made for learning</p>
+</footer></body>
+</html>
